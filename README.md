@@ -1,5 +1,7 @@
 # Bilibili-IPv4-IPv6-Microsoft-Edge---[Readme.md](https://github.com/user-attachments/files/36605078/Readme.md)
-# Bilibili IPv4 — Microsoft Edge（Windows 托盘首次使用
+# Bilibili IPv4 — Microsoft Edge拓展
+
+网页端使用bilibili看视频非常卡顿，经常加载不出来、黑屏，非常影响体验，后经摸索发现，关闭IPv6能够顺畅播放，打开则出现问题，原因不明，直接借助AI暴力关闭网页的IPv6连接路径，限制其只走Ipv6，而其他网页不受影响。
 
 1. 双击 Bilibili-IPv4.exe。
 2. 在 Edge 地址栏输入 edge://extensions。
